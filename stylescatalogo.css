@@ -1,0 +1,77 @@
+/*RESET GENERAL */
+* {
+	margin: 20.1px;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+/*estilos generales*/
+body{
+     font-family: "segoe UI´, ´Tahoma´, ´Geneva´, ´vendana", sans-serif;
+     background-color: #FCE9F8;
+     color: #7295F7;
+     line-height: 2.0;
+     padding: 20px;
+}
+
+/*Encabezados*/
+h1{
+	font-size: 3.0rem;
+	color: #F5DFA9;
+	text-align: center;
+	margin-bottom: 10PX;
+}
+h2{
+	font-size: 2.8rem;
+	color: #005288;
+	margin-top: 20px;
+	text-align: center;
+}
+h3{
+	font-size: 1.2rem;
+	color: #697CF5;
+}
+/* Parrafos*/
+p {
+	text-align: center;
+	font-size: 1rem;
+	margin-bottom: 20px;
+}
+/* linea separadora */
+hr{
+	border: 0;
+	height: 6px;
+	background: #ccc;
+	margin: 20px 0;
+}
+/*tabla*/
+table{
+	width: 100%;
+	border-collapse: collapse;
+	background-color: #ffffff;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 1);
+	margin-top: 20px;
+}
+th, td {
+	border: 3px solid #C5BEF9;
+	padding: 12PX;
+	text-align: center;
+	vertical-align: middle;
+}
+th{
+	background-color: #C4F3D7;
+	color: white;
+}
+tr:nth-child(even) {
+	background-color: #F0F4F8;
+}
+img { 
+   border-radius: 8px;
+    }
+/*Pie de pagina*/
+footer, p:last-of-type {
+	text-align: center;
+	font-size: 0.9rem;
+	color: #666;
+	margin-top: 40px;
+}

@@ -1,0 +1,64 @@
+/* Estilos generales */
+body { 
+    font-family: Arial,Helvetica, sans-serif;
+    margin: 0;
+    background-color: #C5D8F2;
+    color: #48079C;
+}
+
+/* Encabezado */
+header {
+	background-color: #FAEAF7;
+	color: chocolate;
+	text-align: center;
+	padding: 20px;
+}
+
+/* Menu de navegación */
+nav ul {
+	list-style: none;
+	padding: 0;
+}
+
+nav ul li {
+	display: inline;
+	margin: 0 15px;
+}
+
+nav ul li a{
+	text-decoration: none;
+	color: black;
+	font-weight: bold;
+}
+
+nav ul li a:hover {
+	color: #4DB363;
+}
+ 
+ /* Secciones */
+ section {
+ 	padding: 30px;
+ 	margin: 20px;
+ 	background-color: #EDF7EF;
+ 	border-radius: 10px;
+ }
+
+ /* Titulos*/
+ h1, h2 {
+ 	text-align: center;
+ }
+
+ /* Lista de servicios */
+ ol {
+ 	padding-left: 40px;
+ }
+
+ /* Footer */
+ footer {
+ 	background-color: #ADDCB7;
+ 	color: #C0826D;
+ 	text-align: center;
+ 	padding: 18px;
+
+
+ }
